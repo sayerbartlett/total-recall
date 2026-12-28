@@ -1,0 +1,16 @@
+.DS_Store
+.env
+.env.*
+
+# Private billing configuration, invoice copy, and generated invoices
+billing/config.json
+billing/invoice-copy/*.json
+billing/[0-9][0-9][0-9][0-9]-[0-9][0-9]/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
