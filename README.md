@@ -76,3 +76,7 @@ This is optional. Without it, your journal exists only on your computer. If you 
 > Back this journal up to a private GitHub repository.
 
 After that, the agent saves each change there too. Keep the repository private, because your notes may include sensitive details.
+
+## License
+
+[MIT](LICENSE)
